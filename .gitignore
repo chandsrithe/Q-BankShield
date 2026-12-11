@@ -1,0 +1,99 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Logs and runtime artifacts
+logs/*.log
+logs/*.jsonl
+logs/*.txt
+!logs/.gitkeep
+
+# Data and metrics generated during runs
+data/*.csv
+data/*.json
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/keystore.json
+!data/.gitkeep
+!data/README.md
+# Keep reproducible benchmark datasets required by tests and analytics dashboard
+!data/bb84_qubit_scaling.csv
+!data/bb84_simulation_raw_trials.csv
+!data/bb84_simulation_scenario_summary.csv
+!data/crypto_benchmark_raw.csv
+!data/crypto_benchmark_summary.csv
+
+# Large binaries, archives, LaTeX scratch builds, and duplicate packaging
+tectonic.exe
+tectonic.zip
+*.zip
+*.pptx
+journal_jkics_51-2_295378039.pdf
+QBankShield_Team_Package/
+latex_working/
+EndSem_Submission/
+build_full_pptx.py
+build_ieee_paper.py
+build_report_docx.py
+generate_latex_source.py
+reach_24_pages.py
+set_exact_23_pages.py
+tighten_to_22_pages.py
+tune_latex_to_22_pages.py
+scratch_update_front.py
+GITHUB_DEVELOPMENT_PLAN.md
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test and coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/

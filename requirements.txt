@@ -1,0 +1,27 @@
+# Q-BankShield: Dependencies & Requirements
+# Core Cryptography & Security
+cryptography>=42.0.0
+argon2-cffi>=23.1.0
+
+# Scientific & Mathematical Processing
+numpy>=1.26.0
+scipy>=1.12.0
+pandas>=2.0.0
+
+# Visualization & Reporting
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Web Dashboard (Streamlit Multi-page App)
+streamlit>=1.35.0
+
+# Quantum Computing Simulations
+# Qiskit is already installed and verified on this environment
+qiskit>=1.0.0
+qiskit-aer>=0.14.0
+# PennyLane (optional/recommended backend for default.mixed simulation)
+pennylane>=0.33.0
+
+# Testing & Utilities
+pytest>=8.0.0
+python-dotenv>=1.0.0
